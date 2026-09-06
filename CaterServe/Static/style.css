@@ -1,0 +1,58 @@
+@import url('https://fonts.googleapis.com/css2?family=Playball&display=swap');
+
+:root{
+    --color1: #f0ac46;
+    --color2: #fffcf8;
+    --color3: #f5f5eef8;
+}
+
+*{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+
+.navbar-brand{
+    color: var(--color1);
+    font-family: "Playball";
+    font-size: 3.5rem;
+}
+
+.navbar{
+    background-color: var(--color2);
+}
+
+.book_now{
+    background-color: var(--color1);
+    color: black;
+    border: none;
+}
+
+.book_now:hover{
+    background-color: var(--color1);
+    color: black;
+    border: none;
+    
+}
+
+.nav-link{
+    font-size:1.5rem;
+}
+
+.nav-link:hover{
+    color: red;
+}
+
+.banner{
+    background-color: var(--color3);
+}
+
+.hero-img{
+    width: 100%;
+    object-fit: contain;
+}
+
+.content{
+    font-family: "Playball", cursive;
+    font-size: 75px;
+}
+
